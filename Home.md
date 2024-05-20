@@ -3,4 +3,5 @@
 
 # Welcome to the Turistea-project-frontend-7 wiki!
 
-https://github.com/MAKAIABootcamp/Turistea-project-frontend-7/blob/develop/src/assets/Presentacion%20turistea.png
+![Presentacion turistea](https://github.com/MAKAIABootcamp/Turistea-project-frontend-7/blob/develop/src/assets/Presentacion%20turistea.png)
+
