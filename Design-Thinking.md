@@ -1,1 +1,1 @@
-[Causa raíz del problema y necesidades identificadas!]
+# Welcome to the Turistea-project-frontend-7 wiki!
