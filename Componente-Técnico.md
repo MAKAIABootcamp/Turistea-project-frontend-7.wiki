@@ -23,13 +23,13 @@ Las librerias y/o frameworks que utilizamos en este proyecto son:
 
 # Características:
  # Usuario
-  Detalles de post
+   # Detalles de post
   El usuario podrá ver los detalles de su publicación, incluyendo imagenes.
- Crear Reseñas
+ # Crear Reseñas
   Creación de reseñas sobre los lugares que visitó ya sea alojamiento, alimentación y planes.
- Mis reseñas
+ # Mis reseñas
 El usuario podrá visualizar todas las reseñas que ha creado.
 
- Mi plan de ahorros
+ # Mi plan de ahorros
 Gestión y planificación de presupuesto para su próximo viaje.
 
