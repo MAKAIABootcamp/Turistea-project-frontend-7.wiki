@@ -1,6 +1,6 @@
 # Generalidades
 
-#Esta aplicación web está construida con
+# La aplicación web, está construida con:
 * React Js
 * React Router Dom
 * React-Redux
