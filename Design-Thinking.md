@@ -9,14 +9,14 @@ Turistea es una innovadora plataforma web que permite a los usuarios compartir r
 
 # Listado de los features que debe tener el MVP
 * Register 
-Login 
-Home
-Cart 
-Details 
-Profile 
-FormReview 
-MyReview 
-FormTravelPlans 
+* Login 
+* Home
+* Cart 
+* Details 
+* Profile 
+* FormReview 
+* MyReview 
+* FormTravelPlans 
 
 # Prototipo de alta fidelidad
 Prototipo básico propuesto para la realización del proyecto, cabe aclarar que se pueden presentar modificaciones a este prototipo a medida que avanza el proyecto con el fin de mejorar la experiencia de usuario.
