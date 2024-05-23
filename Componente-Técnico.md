@@ -20,3 +20,11 @@ Las librerias y/o frameworks que utilizamos en este proyecto son:
   
   
 </div>
+
+# Características:
+# Usuario
+# Detalles de post
+# Crear Reservas
+# Mis reservas
+# Mi plan de ahorros
+
