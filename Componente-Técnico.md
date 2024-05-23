@@ -12,6 +12,3 @@
 * Tailwind
 * Vite 
 
-Las librerias y/o frameworks que utilizamos en este proyecto son:
-
-GitHub Tailwind CSS JavaScript React Firebase Firestore Cloudinary Sweetaler2 Formik Yup
