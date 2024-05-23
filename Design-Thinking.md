@@ -8,7 +8,7 @@ Personas mayores de 20 años, que les guste viajar y deseen compartir tus experi
 Turistea es una innovadora plataforma web que permite a los usuarios compartir reseñas y opiniones completamente genuinas, sin influencia de marcas. Los usuarios pueden planificar sus futuros viajes mediante un sistema de ahorro integrado, agregar reseñas detalladas de diversos lugares como restaurantes, alojamientos y actividades turísticas. Además, podrán calificar la sostenibilidad de los lugares visitados, ayudando así a promover el turismo responsable.
 
 # Listado de los features que debe tener el MVP
-Register 
+*Register 
 Login 
 Home
 Cart 
