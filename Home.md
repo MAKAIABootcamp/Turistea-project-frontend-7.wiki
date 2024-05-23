@@ -5,3 +5,13 @@
 
 ![Presentacion turistea](https://github.com/MAKAIABootcamp/Turistea-project-frontend-7/blob/develop/src/assets/Presentacion%20turistea.png)
 
+# Realizado por:
+Andrea Guerrero: [https://github.com/annath29](https://github.com/annath29)
+
+Sara Patiño: [https://github.com/Sweet17n](https://github.com/Sweet17n)
+
+Valentina Cedano: [https://github.com/ValenCedano](https://github.com/ValenCedano)
+
+Jerson Roman: [https://github.com/JROMAN13](https://github.com/JROMAN13)
+
+
