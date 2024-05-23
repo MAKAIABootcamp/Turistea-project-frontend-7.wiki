@@ -23,7 +23,7 @@ Las librerias y/o frameworks que utilizamos en este proyecto son:
 
 # Características:
  # Usuario
-   #Detalles de post
+   # Detalles de post
  El usuario 
  Crear Reservas
  Mis reservas
